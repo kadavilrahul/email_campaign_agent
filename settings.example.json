@@ -1,0 +1,40 @@
+{
+  "profile": {
+    "name": "Your Name",
+    "resume_path": "resume.docx",
+    "roles": ["AI Engineer", "Python Developer", "Backend Engineer"],
+    "skills": ["Python", "AI agents", "Go", "Node.js", "PostgreSQL", "Redis", "Linux", "REST APIs"],
+    "locations": ["Remote", "India", "Kerala"]
+  },
+  "database": "outreach-agent.sqlite3",
+  "results_dir": "search-results",
+  "source": {
+    "remotive_url": "https://remotive.com/api/remote-jobs",
+    "max_results": 100,
+    "jobicy_enabled": true,
+    "jobicy_url": "https://jobicy.com/api/jobs",
+    "jobicy_count": 100,
+    "jobicy_geo": "apac,anywhere",
+    "jobicy_industry": "engineering",
+    "jobicy_tag": "python,ai,backend",
+    "duckduckgo_enabled": true,
+    "duckduckgo_url": "https://html.duckduckgo.com/html/",
+    "duckduckgo_max_results": 20
+  },
+  "gmail": {
+    "credentials_path": "credentials.json",
+    "token_path": "token.json",
+    "expected_address": "",
+    "attach_resume": true
+  },
+  "automation": {
+    "daily_limit": 3,
+    "timezone": "Asia/Kolkata",
+    "poll_interval_minutes": 15,
+    "collect_interval_hours": 24
+  },
+  "web": {
+    "host": "127.0.0.1",
+    "port": 8765
+  }
+}

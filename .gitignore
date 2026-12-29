@@ -1,0 +1,39 @@
+# Python environments, caches, and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local configuration and credentials
+settings.json
+.env
+.env.*
+!.env.example
+credentials*.json
+client_secret*.json
+token*
+oauth*.json
+*.pem
+*.key
+*.p12
+
+# Local databases and generated reports/logs
+*.sqlite*
+*.db*
+search-results/
+*.log
+
+# Personal and machine-specific files
+*.docx
+*.DOCX
+Rahul_Dinesh_Resume.DOCX
+chat.txt
+plan.txt
+.DS_Store
